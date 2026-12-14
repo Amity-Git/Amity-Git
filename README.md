@@ -1,4 +1,4 @@
-# Hi, I'm Matthew Emmanuel 👋
+# Hi, I'm Matthew Tommy 👋
 
 ### Data Analyst | Python | AI | Business Intelligence
 

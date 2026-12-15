@@ -40,6 +40,7 @@ Key findings included:
 
 - **Portfolio:** https://datascienceportfol.io/matthewemmanuel4life
 - **GitHub:** https://github.com/Amity-Git
+- - **LinkedIn:** [Matthew Tommy](https://www.linkedin.com/in/matthew-tommy-588a2828b)
 
 ### 🎯 My Goal
 

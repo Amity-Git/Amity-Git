@@ -21,6 +21,14 @@ I transform raw data into meaningful insights through data cleaning, analysis, v
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/AI-8A2BE2?style=for-the-badge" />
 </p>
+### 🧠 Core Competencies
+
+- Analytical Thinking
+- Problem-Solving
+- Critical Thinking
+- Data Interpretation
+- Business Intelligence
+- Data-Driven Decision-Making
 
 ### 📊 Featured Project
 

@@ -49,6 +49,15 @@ Key findings included:
 - **Portfolio:** https://datascienceportfol.io/matthewemmanuel4life
 - **GitHub:** https://github.com/Amity-Git
 - - **LinkedIn:** [Matthew Tommy](https://www.linkedin.com/in/matthew-tommy-588a2828b)
+  - ### 📩 Contact Me
+
+I'm open to data analytics opportunities, collaborations and professional projects.
+
+- **Email:** [matthewemmanuel4life@gmail.com](mailto:matthewemmanuel4life@gmail.com)
+- **Phone:** +234 903 633 4287
+- **LinkedIn:** [Matthew Tommy](https://www.linkedin.com/in/matthew-tommy-588a2828b)
+- **Portfolio:** [View my portfolio](https://datascienceportfol.io/matthewemmanuel4life)
+- **GitHub:** [Explore my projects](https://github.com/Amity-Git)
 
 ### 🎯 My Goal
 

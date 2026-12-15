@@ -63,3 +63,9 @@ I'm open to data analytics opportunities, collaborations and professional projec
 ### 🎯 My Goal
 
 To use data analytics, Python and AI to solve real-world problems and help businesses make informed decisions.
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Amity-Git&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amity-Git&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
